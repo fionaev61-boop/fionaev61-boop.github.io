@@ -99,7 +99,7 @@ const D={
 /* ===== Rendu (ne pas modifier sauf si besoin) ===== */
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const EXT=['png','jpg','jpeg','webp'];
+const EXT=['png','jpg','jpeg','webp','svg','gif','PNG','JPG','JPEG','WEBP'];
 const local=location.protocol==='file:';
 const dl=(h,l)=>`<a href="${h}" download data-doc class="btn bg-sig text-white hover:bg-ink">⬇ ${l}</a>`;
 const ghost='btn border border-ink hover:bg-ink hover:text-paper';
