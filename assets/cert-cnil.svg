@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" role="img" aria-label="Illustration : protection des données personnelles (RGPD)">
+  <rect width="800" height="384" fill="#0f1b2d"/>
+  <g fill="#f6f3ec" fill-opacity=".9">
+    <g id="s"><path d="M400 40l5 15h16l-13 9 5 15-13-9-13 9 5-15-13-9h16z"/></g>
+  </g>
+  <g fill="#e0a800">
+    <use href="#s"/><use href="#s" y="250"/><use href="#s" x="-125" y="125"/><use href="#s" x="125" y="125"/>
+    <use href="#s" x="-63" y="17"/><use href="#s" x="63" y="17"/><use href="#s" x="-108" y="63"/><use href="#s" x="108" y="63"/>
+    <use href="#s" x="-108" y="188"/><use href="#s" x="108" y="188"/><use href="#s" x="-63" y="233"/><use href="#s" x="63" y="233"/>
+  </g>
+  <rect x="352" y="170" width="96" height="76" rx="12" fill="#f6f3ec"/>
+  <path d="M372 170v-24a28 28 0 0 1 56 0v24" fill="none" stroke="#f6f3ec" stroke-width="13"/>
+  <circle cx="400" cy="200" r="10" fill="#e8590c"/><rect x="395" y="202" width="10" height="24" rx="5" fill="#e8590c"/>
+  <g font-family="Arial, sans-serif" font-weight="700" fill="#f6f3ec">
+    <text x="70" y="206" font-size="54">RGPD</text>
+    <text x="596" y="186" font-size="20" fill-opacity=".8">Données</text>
+    <text x="596" y="214" font-size="20" fill-opacity=".8">personnelles</text>
+  </g>
+</svg>

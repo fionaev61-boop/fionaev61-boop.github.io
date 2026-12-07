@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" role="img" aria-label="Illustration : réseaux et routage">
+  <rect width="800" height="384" fill="#0b7a75"/>
+  <g stroke="#fff" stroke-opacity=".09" stroke-width="1">
+    <path d="M0 96H800M0 192H800M0 288H800M133 0V384M266 0V384M400 0V384M533 0V384M666 0V384"/>
+  </g>
+  <g fill="none" stroke="#f6f3ec" stroke-width="4">
+    <path d="M400 192L210 96M400 192L590 96M400 192L210 296M400 192L590 296M210 96H590M210 296H590"/>
+  </g>
+  <g>
+    <g id="n"><circle cx="210" cy="96" r="30" fill="#f6f3ec"/><circle cx="210" cy="96" r="10" fill="#0b7a75"/></g>
+    <use href="#n" x="380"/><use href="#n" y="200"/><use href="#n" x="380" y="200"/>
+  </g>
+  <circle cx="400" cy="192" r="52" fill="#0f1b2d"/>
+  <g fill="none" stroke="#f6f3ec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M374 178h46m-13-11 13 11-13 11M426 208h-46m13-11-13 11 13 11"/>
+  </g>
+  <text x="50" y="212" font-family="Arial, sans-serif" font-weight="700" font-size="46" fill="#f6f3ec">CCNA</text>
+</svg>

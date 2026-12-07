@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio BTS SIO SISR – Fiona EVEHE – Session 2026</title>
-<meta name="description" content="Portfolio de Fiona EVEHE, BTS SIO option SISR, session 2026 : épreuves E5 et E6, projets, veille technologique et certifications.">
+<title>Portfolio BTS SIO SISR – Fiona EVEHE – Session 2027</title>
+<meta name="description" content="Portfolio de Fiona EVEHE, BTS SIO option SISR, session 2027 : épreuves E5 et E6, projets, veille technologique et certifications.">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <script>tailwind.config={theme:{extend:{colors:{ink:'var(--ink)',paper:'var(--paper)',sig:'var(--sig)',rack:'var(--rack)'},fontFamily:{h:['Bricolage Grotesque','sans-serif'],m:['IBM Plex Mono','monospace'],b:['Inter','sans-serif']}}}}</script>
@@ -12,7 +12,9 @@
 /* Palette : modifiez ces 5 variables pour changer toutes les couleurs du site */
 :root{--ink:#0f1b2d;--paper:#f6f3ec;--sig:#e8590c;--rack:#0b7a75;--card:#ffffff}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:Inter,sans-serif;background:var(--paper);color:var(--ink)}
+body{font-family:Inter,sans-serif;background:var(--paper);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+.view>section:first-child{border-top:0}
 .nav a.on{color:var(--sig);border-color:var(--sig)}
 .card{background:var(--card);border:1px solid rgb(15 27 45/.12);border-radius:10px}
 .btn{display:inline-flex;gap:.5rem;align-items:center;padding:.65rem 1.1rem;border-radius:8px;font-weight:500;transition:.2s}
@@ -34,23 +36,23 @@ GUIDE : COMMENT AJOUTER VOS FICHIERS (aucun code à modifier)
 Images (png, jpg, jpeg ou webp, dans assets/) :
   photo, logo-ecole, logo-entreprise1, logo-entreprise2
   a1 a2 a3 a4            -> capture principale du projet ; ajoutez a1-2, a1-3... pour d'autres captures (8 max)
-  cert-ndg cert-ccna cert-anssi cert-cnil cert-cloud
-  veille-5g-ia veille-cryptographie veille-cybersecurite (+ -2, -3...)
+  cert-cnil cert-cloud cert-ccna
+  veille-virtualisation-cloud (+ -2, -3...)
 PDF (dans documents/) :
-  CV.pdf, Tableau_synthese_E5.xlsx, E6_fiche_situation_1_reseau.pdf, E6_fiche_situation_2_systeme.pdf,
+  CV.pdf, Tableau_synthese_E5.pdf (source modifiable : _sources/tableau_synthese_E5.html), E6_fiche_situation_1_reseau.pdf, E6_fiche_situation_2_systeme.pdf,
   A1_projet_AD.pdf, A2_projet_GLPI.pdf, A3_projet_cyber.pdf, A4_projet_cisco.pdf,
-  veille_5g_ia.pdf, veille_cryptographie.pdf, veille_cybersecurite.pdf, cert_*.pdf
+  veille_virtualisation_cloud.pdf, cert_*.pdf (ex. cert_cnil.pdf pour l'attestation RGPD)
 Tant qu'un fichier est absent, un cadre grisé ou la mention « à venir » s'affiche.
 -->
 <main id="app"></main>
-<footer class="bg-ink text-paper/80 text-sm py-8 text-center font-m">Portfolio BTS SIO option SISR · Session 2026 · <span id="foot"></span></footer>
+<footer class="bg-ink text-paper text-sm py-8 text-center font-m">Portfolio BTS SIO option SISR · Session 2027 · <span id="foot"></span></footer>
 
 <script>
 /* ===== À PERSONNALISER : textes du portfolio. Les images/PDF sont détectés automatiquement (voir README en bas du fichier) ===== */
 const D={
  nom:"Fiona EVEHE", candidat:"N° candidat : 00000000", centre:"CFA INGETIS",
- github:"https://github.com/fionaev61-boop", email:"Fionaev61@gmail.com", linkedin:"", /* collez l'URL complète de votre profil LinkedIn, ex. https://www.linkedin.com/in/... */
- cv:"documents/CV.pdf", e5:"documents/Tableau_synthese_E5.xlsx",
+ github:"https://github.com/fionaev61-boop", portfolio:"https://fionaev61-boop.github.io/",email:"Fionaev61@gmail.com", linkedin:"https://www.linkedin.com/in/fiona-evehe-53a4a733a",/* collez l'URL complète de votre profil LinkedIn, ex. https://www.linkedin.com/in/... */
+ cv:"documents/CV.pdf", e5:"documents/Tableau_synthese_E5.pdf",
  accroche:"Étudiante en 2ᵉ année de BTS SIO, option SISR : je participe au support, à l'administration et à la sécurisation des infrastructures réseau et système.",
  profil:"Passionnée par les réseaux et les systèmes, j'ai alterné un stage de 5 semaines (1ʳᵉ année) à la Mairie du Bourget et une alternance (2ᵉ année) chez Tenexa, en prestation à l'Agence Française de Développement. Je souhaite poursuivre vers la cybersécurité ou l'administration systèmes et réseaux.",
  competences:["Active Directory · DNS · DHCP","VLAN · Routage · Cisco","EasyVista · 3CX","Windows Server · Debian · Windows 11","Microsoft 365"],
@@ -65,7 +67,7 @@ const D={
    infos:[["Secteur d'activité","Secteur public : administration territoriale et services publics locaux."],["Effectif","Environ 300 agents municipaux, répartis entre les différents services."],["Service informatique","Petite équipe de 1 à 3 personnes : gestion du parc, déploiement des équipements, assistance aux agents, maintien en condition opérationnelle des outils numériques et gestion des accès physiques aux locaux par badges."],["Mon environnement","Un service à taille humaine, qui m'a permis de découvrir plusieurs aspects de la gestion informatique d'une collectivité et d'intervenir auprès de différents services municipaux."]]},
   {n:"Tenexa, en prestation à l'Agence Française de Développement",logo:"assets/logo-entreprise2",lieu:"5 rue Roland Barthes, 75012 Paris",
    infos:[["Secteur d'activité","Entreprise de services du numérique (ESN) : support informatique, infrastructures IT, cloud et cybersécurité."],["Prestation","Tenexa intervient dans les locaux de l'Agence Française de Développement (AFD) pour le support informatique des collaborateurs."],["Environnement","Le dispositif IT de l'AFD est organisé en pôles : le service de proximité (HPSM) auprès des utilisateurs, et le pôle PSU dédié à la gestion des incidents."],["Rôle du pôle PSU","Réceptionner, qualifier, enregistrer et suivre les incidents et demandes, puis les orienter vers les équipes compétentes."],["Mon intégration","Technicienne Helpdesk en alternance, au sein du pôle PSU (une dizaine de collaborateurs). L'équipe réceptionne les appels des agents du siège, des agences et des implantations internationales."]]}],
- ecole:{n:"CFA Ingetis",logo:"assets/logo-ecole",lieu:"Paris 5ème, France",infos:[["Formation","BTS SIO option SISR en alternance."],["À compléter","Présentation de l'école et rythme d'alternance."]]},
+ ecole:{n:"CFA Ingetis",logo:"assets/logo-ecole",lieu:"62 bis Rue Gay-Lussac, 75005 Paris",infos:[["Formation","BTS SIO option SISR en alternance."],["Présentation","Je poursuis ma formation en **BTS Services Informatiques aux Organisations (SIO), option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)** au sein de l'école **INGETIS**, un établissement d'enseignement supérieur spécialisé dans les formations aux métiers de l'informatique et du numérique. L'école propose un environnement d'apprentissage qui associe enseignements théoriques et mises en pratique afin de préparer les étudiants aux réalités du secteur informatique. Le programme aborde notamment l'administration des systèmes, les infrastructures réseaux, la cybersécurité, le développement et le support informatique. Ma formation repose sur un rythme d'alternance de **2 jours à l'école et 3 jours en entreprise par semaine**. Cette organisation me permet d'approfondir les connaissances acquises en cours et de développer progressivement mes compétences techniques à travers leur mise en application dans le monde professionnel."]]},
  comp:[
   ["Gérer le patrimoine informatique","Recenser les ressources, gérer les sauvegardes, vérifier habilitations et continuité de service"],
   ["Répondre aux incidents et aux demandes d'assistance","Collecter, suivre et traiter les demandes réseau, système et applicatives"],
@@ -79,27 +81,43 @@ const D={
   {t:"Fiche de situation 1 : Réseau",d:"Contexte, besoin, solution mise en œuvre, outils et résultats. Décrivez ici la situation professionnelle réseau (VLAN, routage, câblage…).",f:"documents/E6_fiche_situation_1_reseau.pdf"},
   {t:"Fiche de situation 2 : Système",d:"Contexte, besoin, solution mise en œuvre, outils et résultats. Décrivez ici la situation professionnelle système (déploiement, AD, Linux…).",f:"documents/E6_fiche_situation_2_systeme.pdf"}],
  projets:[
-  {c:"A1",t:"Projet Active Directory",d:"Installation d'AD DS, DNS et DHCP, création des OU, groupes et comptes, intégration des postes clients au domaine.",tags:["Windows Server","AD DS","DNS","DHCP"],f:"documents/A1_projet_AD.pdf",img:"assets/a1"},
-  {c:"A2",t:"Projet GLPI",d:"GLPI sur Debian (Apache, PHP, MariaDB) : gestion de parc et de tickets d'assistance.",tags:["Debian","GLPI","MariaDB"],f:"documents/A2_projet_GLPI.pdf",img:"assets/a2"},
-  {c:"A3",t:"Projet Cybersécurité",d:"Environnement collaboratif Nextcloud sécurisé, accès via Active Directory, durcissement et bonnes pratiques.",tags:["Nextcloud","Sécurité","AD"],f:"documents/A3_projet_cyber.pdf",img:"assets/a3"},
-  {c:"A4",t:"Projet Cisco",d:"Architecture VLSM, VLAN, trunk, routage statique/dynamique et inter-VLAN sur équipements physiques.",tags:["Cisco","VLAN","Routage"],f:"documents/A4_projet_cisco.pdf",img:"assets/a4"}],
- veille:[
-  {t:"5G / Intelligence artificielle",src:"Source, date",f:"documents/veille_5g_ia.pdf",img:"assets/veille-5g-ia",r:[["RGPD","ok","Base légale, minimisation et analyse d'impact (art. 5, 6, 35)"],["CNIL","warn","Recommandations IA et données personnelles à vérifier"],["ANSSI","warn","Sécurité des réseaux 5G et des systèmes d'IA"]]},
-  {t:"Cryptographie",src:"Source, date",f:"documents/veille_cryptographie.pdf",img:"assets/veille-cryptographie",r:[["RGPD","ok","Chiffrement comme mesure de sécurité (art. 32)"],["CNIL","ok","Guide de sécurité des données personnelles"],["ANSSI","ok","Référentiel général de sécurité, algorithmes recommandés"]]},
-  {t:"Cybersécurité",src:"Source, date",f:"documents/veille_cybersecurite.pdf",img:"assets/veille-cybersecurite",r:[["RGPD","warn","Notification des violations sous 72 h (art. 33)"],["CNIL","warn","Procédure de déclaration d'incident"],["ANSSI","ok","Guide d'hygiène informatique"]]}],
+  /* etat : "encours" (Projet en cours) ou "avenir" (À venir) ; supprimez etat quand le projet est terminé */
+  {c:"A1",etat:"encours",t:"Projet Active Directory",d:"Installation d'AD DS, DNS et DHCP, création des OU, groupes et comptes, intégration des postes clients au domaine.",tags:["Windows Server","AD DS","DNS","DHCP"],f:"documents/A1_projet_AD.pdf",img:"assets/a1"},
+  {c:"A2",etat:"avenir",t:"Projet GLPI",d:"GLPI sur Debian (Apache, PHP, MariaDB) : gestion de parc et de tickets d'assistance.",tags:["Debian","GLPI","MariaDB"],f:"documents/A2_projet_GLPI.pdf",img:"assets/a2"},
+  {c:"A3",etat:"avenir",t:"Projet Cybersécurité",d:"Environnement collaboratif Nextcloud sécurisé, accès via Active Directory, durcissement et bonnes pratiques.",tags:["Nextcloud","Sécurité","AD"],f:"documents/A3_projet_cyber.pdf",img:"assets/a3"},
+  {c:"A4",etat:"avenir",t:"Projet Cisco",d:"Architecture VLSM, VLAN, trunk, routage statique/dynamique et inter-VLAN sur équipements physiques.",tags:["Cisco","VLAN","Routage"],f:"documents/A4_projet_cisco.pdf",img:"assets/a4"}],
+ veille:{
+  theme:"Virtualisation et évolution vers le Cloud computing",
+  problematique:"Comment les évolutions des technologies de virtualisation contribuent-elles à la modernisation des infrastructures informatiques et à leur transition vers le Cloud computing ?",
+  objectif:"Comprendre les évolutions des technologies de virtualisation et analyser leur rôle dans la modernisation des infrastructures informatiques et le développement du Cloud.",
+  secteur:"Informatique : systèmes, réseaux et infrastructures.",
+  f:"documents/veille_virtualisation_cloud.pdf", img:"assets/veille-virtualisation-cloud",
+  axes:[
+   {t:"Les fondamentaux de la virtualisation",q:["Qu'est-ce que la virtualisation ?","Comment fonctionne un hyperviseur ?","Quelle différence entre type 1 et type 2 ?","Quels sont les avantages de la virtualisation ?"]},
+   {t:"L'évolution des technologies",q:["VMware et Hyper-V","Proxmox et KVM","Les nouvelles fonctionnalités","Les évolutions du marché de la virtualisation"]},
+   {t:"Les nouvelles formes de virtualisation",q:["La conteneurisation","Docker et Kubernetes","Les différences entre machines virtuelles et conteneurs","L'automatisation des infrastructures"]},
+   {t:"La transition vers le Cloud",q:["Le fonctionnement du Cloud computing","Les modèles IaaS, PaaS et SaaS","Le Cloud privé, public et hybride","Le rôle de la virtualisation dans le Cloud"]}],
+  /* type : "Source officielle", "Média spécialisé" ou "Organisme de référence" */
+  sources:[
+   {n:"Proxmox",type:"Source officielle",d:"Actualités et documentation sur la virtualisation.",url:"https://www.proxmox.com/"},
+   {n:"VMware",type:"Source officielle",d:"Évolutions des solutions de virtualisation.",url:"https://blogs.vmware.com/"},
+   {n:"Microsoft Azure",type:"Source officielle",d:"Virtualisation et infrastructures Cloud.",url:"https://azure.microsoft.com/blog/"},
+   {n:"Docker",type:"Source officielle",d:"Évolutions de la conteneurisation.",url:"https://www.docker.com/blog/"},
+   {n:"Red Hat",type:"Source officielle",d:"Virtualisation, Linux et technologies Cloud.",url:"https://www.redhat.com/en/blog"},
+   {n:"ANSSI",type:"Organisme de référence",d:"Sécurité des infrastructures.",url:"https://cyber.gouv.fr/"}]},
  outils:"Outils de veille : flux RSS, newsletters CERT-FR, alertes CNIL, Feedly.",
  certifs:[
-  {t:"NDG Linux",o:"Cisco Networking Academy",img:"assets/cert-ndg",f:"documents/cert_ndg_linux.pdf"},
-  {t:"CCNA",o:"Cisco",img:"assets/cert-ccna",f:"documents/cert_ccna.pdf"},
-  {t:"SecNumacadémie",o:"ANSSI",img:"assets/cert-anssi",f:"documents/cert_anssi.pdf"},
-  {t:"Parcours RGPD",o:"CNIL",img:"assets/cert-cnil",f:"documents/cert_cnil.pdf"},
-  {t:"Azure / AWS",o:"Microsoft / Amazon",img:"assets/cert-cloud",f:"documents/cert_cloud.pdf"}]
+  /* etat : "encours" ou "avenir" ; docs : liste de [texte du bouton, fichier PDF] */
+  {t:"Atelier RGPD",o:"CNIL",etat:"encours",img:"assets/cert-cnil",docs:[["Attestation module 1","documents/cert_cnil.pdf"],["Attestation module 2","documents/cert_cnil_2.pdf"]]},
+  {t:"AWS",o:"Amazon Web Services",etat:"avenir",img:"assets/cert-cloud",docs:[["Certification AWS","documents/cert_aws.pdf"]]},
+  {t:"CCNA",o:"Cisco",etat:"avenir",img:"assets/cert-ccna",docs:[["Certification CCNA","documents/cert_ccna.pdf"]]}]
 };
 
 /* ===== Rendu (ne pas modifier sauf si besoin) ===== */
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const EXT=['png','jpg','jpeg','webp','svg','gif','PNG','JPG','JPEG','WEBP'];
+const md=t=>String(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const EXT=['png','jpg','jpeg','webp','svg']; /* une vraie capture (png, jpg...) passe avant l'illustration svg */
 const local=location.protocol==='file:';
 const dl=(h,l)=>`<a href="${h}" download data-doc class="btn bg-sig text-white hover:bg-ink">⬇ ${l}</a>`;
 const ghost='btn border border-ink hover:bg-ink hover:text-paper';
@@ -109,46 +127,68 @@ const slot=(base,alt,c)=>`<div data-img="${base}" data-alt="${esc(alt)}" data-cl
 /* galerie : base, base-2, base-3 ... */
 const gallery=(base,alt)=>`<div data-gallery="${base}" data-alt="${esc(alt)}" class="flex gap-2 flex-wrap mt-3"></div>`;
 const sec=(id,tt,sub,body,alt)=>`<section id="${id}" class="${alt?'bg-black/[.03]':''} py-16 border-t border-ink/10"><div class="max-w-6xl mx-auto px-5"><h2 class="font-h font-extrabold text-3xl md:text-4xl">${tt}</h2><p class="mt-2 mb-8 text-ink/70 max-w-2xl">${sub}</p>${body}</div></section>`;
-const NAV=[["accueil","Accueil"],["cv","CV"],["e5","E5"],["e6","E6"],["projets","Projets"],["veille","Veille"],["certifs","Certifications"]];
+const NAV=[["accueil","Accueil"],["e5","E5"],["e6","E6"],["projets","Projets"],["veille","Veille"],["certifs","Certifications"]];
 const st={ok:["bg-emerald-100 text-emerald-800","Conforme"],warn:["bg-amber-100 text-amber-800","À vérifier"],ko:["bg-red-100 text-red-800","Non conforme"]};
 const maps=a=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a)}`;
-const lieu=(e,ecole)=>`<article class="card p-6"><div class="flex items-center gap-4">${slot(e.logo,'Logo '+e.n,'w-16 h-16 object-contain rounded shrink-0')}<div><p class="font-m text-xs text-rack">${ecole?'École':'Entreprise'}</p><h3 class="font-h font-bold text-lg leading-tight">${e.n}</h3></div></div><dl class="mt-4 space-y-2 text-sm">${e.infos.map(([k,v])=>`<div><dt class="font-medium">${k}</dt><dd class="text-ink/75">${v}</dd></div>`).join('')}</dl><a class="inline-block mt-4 text-sm text-sig underline" target="_blank" rel="noopener" href="${maps(e.lieu)}">📍 ${e.lieu}</a></article>`;
+const lieu=(e,ecole)=>`<article class="card p-6"><div class="flex items-center gap-4">${slot(e.logo,'Logo '+e.n,'w-16 h-16 object-contain rounded shrink-0')}<div><p class="font-m text-xs text-rack">${ecole?'École':'Entreprise'}</p><h3 class="font-h font-bold text-lg leading-tight">${e.n}</h3></div></div><dl class="mt-4 space-y-2 text-sm">${e.infos.map(([k,v])=>`<div><dt class="font-medium">${k}</dt><dd class="text-ink/75">${md(v)}</dd></div>`).join('')}</dl><a class="inline-block mt-4 text-sm text-sig underline" target="_blank" rel="noopener" href="${maps(e.lieu)}">📍 ${e.lieu}</a></article>`;
 
 $('#brand').innerHTML=`${D.nom.split(' ')[0].toLowerCase()}<span class="text-sig">.</span>sisr`;
 $('#foot').textContent=D.nom;
 $('#nav').innerHTML=NAV.map(([i,l])=>`<a href="#${i}" class="py-1 border-b-2 border-transparent hover:text-sig">${l}</a>`).join('');
 
 const hero=`<section id="accueil" class="pt-16 pb-14"><div class="max-w-6xl mx-auto px-5 grid md:grid-cols-5 gap-10 items-center">
- <div class="md:col-span-3"><p class="font-m text-rack text-sm">BTS SIO · option SISR · session 2026</p>
+ <div class="md:col-span-3"><p class="font-m text-rack text-sm">BTS SIO · option SISR · session 2027</p>
  <h1 class="font-h font-extrabold text-5xl md:text-7xl leading-[1.02] mt-3">${D.nom}</h1>
  <p class="mt-5 text-lg max-w-xl">${D.accroche}</p><p class="mt-3 text-ink/70 max-w-xl">${D.profil}</p>
- <div class="mt-7 flex flex-wrap gap-3">${dl(D.cv,'Télécharger mon CV')}<a href="${D.github}" target="_blank" rel="noopener" class="${ghost}">GitHub</a>${D.linkedin.startsWith('http')?`<a href="${D.linkedin}" target="_blank" rel="noopener" class="${ghost}">LinkedIn</a>`:''}<a href="mailto:${D.email}" class="${ghost}">Me contacter</a></div></div>
- <div class="md:col-span-2"><figure class="relative max-w-sm mx-auto"><div class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl bg-sig/80"></div>${slot('assets/photo','Photo professionnelle de '+D.nom,'relative w-full aspect-[4/5] object-cover rounded-2xl border-2 border-ink')}<figcaption class="relative mt-5 font-m text-xs text-ink/70">${D.nom} · BTS SIO SISR</figcaption></figure>
- <div class="flex flex-wrap gap-2 mt-4">${D.competences.map(c=>`<span class="font-m text-xs bg-ink text-paper px-2.5 py-1 rounded">${c}</span>`).join('')}</div></div></div>
- <div class="max-w-6xl mx-auto px-5 mt-14 grid md:grid-cols-2 gap-6">
+ <div class="mt-7 flex flex-wrap gap-3"><a href="#parcours" class="btn bg-sig text-white hover:bg-ink">Voir mon parcours</a><a href="${D.cv}" download data-doc class="${ghost}">Télécharger mon CV</a><a href="#contact" class="${ghost}">Me contacter</a></div></div>
+ <div class="md:col-span-2"><figure class="relative max-w-sm mx-auto"><div class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl bg-sig/80"></div>${slot('assets/photo','Photo professionnelle de '+D.nom,'relative w-full aspect-[4/5] object-cover rounded-2xl border-2 border-ink')}</figure></div></div>
+</section>`;
+
+/* carte de contact : affichée en bas de l'accueil */
+const contact=`<section id="contact" class="pb-16"><div class="max-w-6xl mx-auto px-5"><div class="rounded-2xl bg-ink text-paper p-6 md:p-8 grid md:grid-cols-2 gap-6 items-center">
+  <div><h2 class="font-h font-extrabold text-2xl md:text-3xl">Me contacter</h2><p class="mt-3 text-paper/80">Une question sur mon parcours ou mes réalisations ? Écrivez-moi.</p></div>
+  <ul class="grid gap-3">${[["E-mail","mailto:"+D.email,D.email],["LinkedIn",D.linkedin.startsWith('http')?D.linkedin:"",D.linkedin.replace(/^https?:\/\/(www\.)?/,'')],["GitHub",D.github,D.github.replace(/^https?:\/\//,'')]].map(([k,h,t])=>`<li class="bg-paper text-ink rounded-lg px-4 py-3 flex flex-wrap items-center gap-x-4"><span class="font-m text-xs text-rack w-20">${k}</span>${h?`<a href="${h}" ${k==='E-mail'?'':'target="_blank" rel="noopener"'} class="font-medium underline break-all">${t}</a>`:'<span class="text-ink/50 italic">lien à ajouter</span>'}</li>`).join('')}</ul></div></div></section>`;
+
+const parcours=sec('parcours','Mon parcours',"Le BTS SIO, mon rôle en entreprise et les structures qui m'accueillent.",`
+ <div class="grid md:grid-cols-2 gap-6">
   <div class="card p-6"><h3 class="font-h font-bold text-xl">Le BTS SIO</h3><p class="text-ink/70 mt-2 text-sm">Services Informatiques aux Organisations : diplôme de niveau 5 en deux ans, avec un tronc commun puis une option.</p>
   <div class="mt-4 grid gap-3">${D.options.map(o=>`<div class="p-4 rounded-lg border ${o.on?'border-sig bg-sig/5':'border-ink/15'}"><b class="font-h">${o.n}</b> · ${o.t}${o.on?' <span class="font-m text-xs text-sig">(mon option)</span>':''}<p class="text-sm text-ink/70 mt-1">${o.d}</p></div>`).join('')}</div></div>
   <div class="card p-6"><h3 class="font-h font-bold text-xl">Mon rôle en entreprise</h3><div class="mt-4 grid gap-5">${D.experiences.map(x=>`<div><p class="font-h font-bold">${x.p} <span class="block font-m text-xs text-rack font-normal">${x.d} · ${x.e}</span></p><ul class="list-disc ml-5 mt-1 text-sm text-ink/80 space-y-0.5">${x.r.map(r=>`<li>${r}</li>`).join('')}</ul></div>`).join('')}</div></div></div>
- <div class="max-w-6xl mx-auto px-5 mt-6 grid md:grid-cols-3 gap-6 items-start">${D.entreprises.map(e=>lieu(e)).join('')}${lieu(D.ecole,1)}</div></section>`;
+ <div class="mt-6 grid md:grid-cols-3 gap-6 items-start">${D.entreprises.map(e=>lieu(e)).join('')}${lieu(D.ecole,1)}</div>`);
 
-const cv=sec('cv','Mon CV','Consultable directement ici et téléchargeable par tous.',`
- <div class="card p-3 md:p-4"><div class="flex flex-wrap items-center justify-between gap-3 px-2 pb-3"><span class="font-m text-sm">${D.nom} · CV à jour</span><span class="flex gap-3 flex-wrap">${view(D.cv,'Ouvrir dans un onglet')}${dl(D.cv,'Télécharger (PDF)')}</span></div>
- <div id="cvbox"><object data="${D.cv}#view=FitH" type="application/pdf" class="w-full h-[75vh] rounded-lg bg-white" aria-label="CV de ${esc(D.nom)}"><div class="p-8 text-center text-sm">Votre navigateur n'affiche pas les PDF intégrés. <a class="text-sig underline" href="${D.cv}">Ouvrir le CV</a></div></object></div></div>`,1);
-
-const e5=sec('e5','Épreuve E5','Tableau de synthèse des réalisations professionnelles, période septembre 2025 – août 2026.',`
- <div class="card p-5 mb-6 flex flex-wrap items-center justify-between gap-4"><div class="font-m text-sm"><div>${D.nom} · ${D.candidat}</div><div>${D.centre} · Option SISR · Session 2026</div><div>Portfolio : <a class="text-sig underline" href="${D.github}">${D.github}</a></div></div>${dl(D.e5,'Télécharger le tableau (.xlsx)')}</div>
- <div class="grid md:grid-cols-3 gap-4 mb-8">${D.comp.map(([t,d],i)=>`<div class="card p-5"><p class="font-m text-xs text-rack">Compétence ${i+1}</p><h3 class="font-h font-bold mt-1">${t}</h3><p class="text-sm text-ink/70 mt-2">${d}</p></div>`).join('')}</div>
- ${D.real.map(([t,l])=>`<div class="card p-5"><h3 class="font-h font-bold mb-3">${t}</h3><ul class="text-sm grid md:grid-cols-2 gap-x-8 gap-y-1.5 text-ink/80">${l.map(x=>`<li class="pl-3 border-l-2 border-sig">${x}</li>`).join('')}</ul></div>`).join('')}`);
+const t5='font-h font-bold text-2xl mt-12 mb-2',s5='text-ink/70 mb-5 max-w-2xl text-sm';
+const e5=sec('e5','Épreuve E5',"Support et mise à disposition de services informatiques : l'épreuve s'appuie sur ce portfolio et sur le tableau de synthèse des réalisations professionnelles.",`
+ <h3 class="font-h font-bold text-2xl mb-2">Mon tableau de synthèse</h3><p class="${s5}">Il récapitule mes réalisations et les compétences mobilisées pour chacune.</p>
+ <div class="card p-5 flex flex-wrap items-center justify-between gap-4"><div class="font-m text-sm"><div>${D.nom} · ${D.candidat}</div><div>${D.centre} · Option SISR · Session 2027</div><div>Portfolio : <a class="text-sig underline" href="${D.portfolio}">${D.portfolio}</a></div></div><span class="flex flex-wrap gap-3">${view(D.e5,'Consulter le tableau')}${dl(D.e5,'Télécharger (PDF)')}</span></div>
+ <h3 class="${t5}">Les compétences évaluées</h3><p class="${s5}">Les six blocs de compétences du BTS SIO.</p>
+ <div class="grid md:grid-cols-3 gap-4">${D.comp.map(([t,d],i)=>`<div class="card p-5"><p class="font-m text-xs text-rack">Compétence ${i+1}</p><h3 class="font-h font-bold mt-1">${t}</h3><p class="text-sm text-ink/70 mt-2">${d}</p></div>`).join('')}</div>
+ <h3 class="${t5}">Réalisations en cours de formation</h3><p class="${s5}">Travaux pratiques et projets menés à l'école.</p>
+ ${D.real.map(([t,l])=>`<div class="card p-5"><ul class="text-sm grid md:grid-cols-2 gap-x-8 gap-y-2 text-ink/80">${l.map(x=>`<li class="pl-3 border-l-2 border-sig">${x}</li>`).join('')}</ul></div>`).join('')}
+ <h3 class="${t5}">Réalisations en milieu professionnel</h3><p class="${s5}">Missions réalisées pendant mon stage et mon alternance.</p>
+ <div class="grid md:grid-cols-2 gap-4">${D.experiences.map(x=>`<article class="card p-5"><p class="font-m text-xs text-rack">${x.p} · ${x.d}</p><h4 class="font-h font-bold text-lg mt-1">${x.e}</h4><ul class="mt-3 text-sm text-ink/80 space-y-2">${x.r.map(r=>`<li class="pl-3 border-l-2 border-sig">${r}</li>`).join('')}</ul></article>`).join('')}</div>`);
 
 const e6=sec('e6','Épreuve E6','Deux fiches de situations professionnelles : présentation et documentation.',`<div class="grid md:grid-cols-2 gap-6">${D.e6.map(x=>`<article class="card p-6"><h3 class="font-h font-bold text-xl">${x.t}</h3><p class="mt-3 text-ink/80 text-sm">${x.d}</p><div class="mt-5 flex gap-3 flex-wrap">${view(x.f,'Consulter la fiche')}${dl(x.f,'PDF')}</div></article>`).join('')}</div>`,1);
 
-const pr=sec('projets','Projets','Ateliers professionnels réalisés pendant la formation, avec explications, captures et documentation.',`<div class="grid md:grid-cols-2 gap-6">${D.projets.map(p=>`<article class="card overflow-hidden">${slot(p.img,'Capture '+p.t,'w-full h-48 object-cover')}<div class="p-6"><p class="font-m text-xs text-sig">${p.c}</p><h3 class="font-h font-bold text-xl">${p.t}</h3><p class="text-sm mt-2 text-ink/80">${p.d}</p><div class="flex flex-wrap gap-2 mt-3">${p.tags.map(t=>`<span class="font-m text-xs border border-ink/30 px-2 py-0.5 rounded">${t}</span>`).join('')}</div>${gallery(p.img,'Capture supplémentaire '+p.t)}<span class="inline-block mt-4">${view(p.f,'Documentation (PDF) →')}</span></div></article>`).join('')}</div>`);
+const ETAT={encours:'<span class="font-m text-xs bg-sig text-white px-2.5 py-1 rounded-full">Projet en cours</span>',avenir:'<span class="font-m text-xs border border-ink/40 text-ink/70 px-2.5 py-1 rounded-full">À venir</span>'};
+const pr=sec('projets','Projets','Ateliers professionnels de la formation : un projet est en cours, les autres arrivent.',`<div class="grid md:grid-cols-2 gap-6">${D.projets.map(p=>`<article class="card overflow-hidden">${slot(p.img,'Illustration du '+p.t.toLowerCase(),'w-full aspect-[25/12] object-cover')}<div class="p-6"><p class="flex items-center justify-between gap-3"><span class="font-m text-xs text-sig">${p.c}</span>${ETAT[p.etat]||''}</p><h3 class="font-h font-bold text-xl">${p.t}</h3><p class="text-sm mt-2 text-ink/80">${p.d}</p><div class="flex flex-wrap gap-2 mt-3">${p.tags.map(t=>`<span class="font-m text-xs border border-ink/30 px-2 py-0.5 rounded">${t}</span>`).join('')}</div>${gallery(p.img,'Capture supplémentaire '+p.t)}<span class="inline-block mt-4">${view(p.f,'Documentation (PDF) →')}</span></div></article>`).join('')}</div>`);
 
-const ve=sec('veille','Veille technologique et juridique',"Chaque actualité est confrontée au RGPD, aux recommandations de la CNIL et à celles de l'ANSSI.",`<div class="grid gap-5">${D.veille.map(v=>`<article class="card p-6"><div class="flex flex-wrap justify-between gap-2"><h3 class="font-h font-bold text-xl">${v.t}</h3><span class="font-m text-xs text-ink/60">${v.src}</span></div><div class="grid md:grid-cols-3 gap-3 mt-4">${v.r.map(([k,s,t])=>`<div class="p-3 rounded-lg bg-paper"><div class="flex justify-between items-center"><b class="font-m text-sm">${k}</b><span class="text-xs px-2 py-0.5 rounded ${st[s][0]}">${st[s][1]}</span></div><p class="text-sm mt-2 text-ink/80">${t}</p></div>`).join('')}</div>${gallery(v.img,'Capture de veille '+v.t)}<span class="inline-block mt-4">${view(v.f,'Document de veille (PDF) →')}</span></article>`).join('')}</div><p class="mt-6 text-sm text-ink/70 font-m">${D.outils}</p>`,1);
+const V=D.veille,h3v='font-h font-bold text-xl mt-10 mb-4';
+const ve=sec('veille','Veille technologique',V.theme,`
+ <div class="card p-6" style="border-left:4px solid var(--sig)"><p class="font-m text-xs text-rack">Problématique</p><p class="font-h font-bold text-xl md:text-2xl mt-2 leading-snug">${V.problematique}</p></div>
+ <div class="grid md:grid-cols-3 gap-4 mt-4"><div class="card p-5 md:col-span-2"><p class="font-m text-xs text-rack">Objectif de la veille</p><p class="text-sm mt-2 text-ink/80">${V.objectif}</p></div><div class="card p-5"><p class="font-m text-xs text-rack">Secteur</p><p class="text-sm mt-2 text-ink/80">${V.secteur}</p></div></div>
+ <h3 class="${h3v}">Axes de recherche</h3>
+ <div class="grid md:grid-cols-2 gap-4">${V.axes.map((x,i)=>`<article class="card p-5"><p class="font-m text-xs text-sig">Axe ${i+1}</p><h4 class="font-h font-bold text-lg mt-1">${x.t}</h4><ul class="mt-3 text-sm text-ink/80 space-y-1.5">${x.q.map(q=>`<li class="pl-3 border-l-2 border-sig">${q}</li>`).join('')}</ul></article>`).join('')}</div>
+ <h3 class="${h3v}">Sources d'information</h3>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">${V.sources.map(x=>`<a href="${x.url}" target="_blank" rel="noopener" class="card p-5 block hover:border-sig"><p class="font-m text-xs text-rack">${x.type}</p><h4 class="font-h font-bold mt-1">${x.n} <span aria-hidden="true">↗</span></h4><p class="text-sm mt-2 text-ink/75">${x.d}</p></a>`).join('')}</div>
+ ${gallery(V.img,'Capture de veille')}<span class="inline-block mt-6">${view(V.f,'Document de veille (PDF) →')}</span>
+ <p class="mt-6 text-sm text-ink/70 font-m">${D.outils}</p>`,1);
 
-const ce=sec('certifs','Certifications','Certifications et badges obtenus, avec justificatifs.',`<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">${D.certifs.map(c=>`<article class="card overflow-hidden">${slot(c.img,'Badge '+c.t,'w-full h-40 object-contain bg-white p-3')}<div class="p-5"><h3 class="font-h font-bold">${c.t}</h3><p class="text-sm text-ink/70">${c.o}</p><span class="inline-block mt-3">${view(c.f,'Voir le justificatif →')}</span></div></article>`).join('')}</div>`);
+const ETATC={encours:'<span class="font-m text-xs bg-sig text-white px-2.5 py-1 rounded-full">En cours</span>',avenir:'<span class="font-m text-xs border border-ink/40 text-ink/70 px-2.5 py-1 rounded-full">À venir</span>'};
+const ce=sec('certifs','Certifications','Formations certifiantes en cours et à venir, avec justificatifs.',`<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 items-start">${D.certifs.map(c=>`<article class="card overflow-hidden">${slot(c.img,'Illustration '+c.t,'w-full aspect-[25/12] object-cover')}<div class="p-5"><div class="flex items-start justify-between gap-3"><div><h3 class="font-h font-bold text-lg">${c.t}</h3><p class="text-sm text-ink/70">${c.o}</p></div>${ETATC[c.etat]||''}</div>${c.docs.length?`<div class="mt-4 flex flex-wrap gap-2">${c.docs.map(([l,f])=>`<a href="${f}" target="_blank" rel="noopener" class="${ghost} text-sm">${l} (PDF)</a>`).join('')}</div>`:''}</div></article>`).join('')}</div>`);
 
-$('#app').innerHTML=hero+cv+e5+e6+pr+ve+ce;
+/* Une rubrique = une vue : une seule est affichée à la fois (voir « Navigation » plus bas) */
+const VUES={accueil:hero+parcours+contact,e5:e5,e6:e6,projets:pr,veille:ve,certifs:ce};
+$('#app').innerHTML=Object.entries(VUES).map(([k,h])=>`<div class="view" data-view="${k}" hidden>${h}</div>`).join('');
 
 /* ===== Détection automatique des images et documents ===== */
 const ok=u=>new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u});
@@ -166,19 +206,21 @@ document.querySelectorAll('[data-gallery]').forEach(async el=>{
  }
 });
 /* document absent : bouton grisé « à venir » (nécessite d'être en ligne ou sur Live Server) */
-if(!local){
- document.querySelectorAll('a[data-doc]').forEach(async a=>{
-  try{const r=await fetch(a.getAttribute('href'),{method:'HEAD'});if(r.ok)return}catch(e){}
-  a.removeAttribute('href');a.removeAttribute('download');a.removeAttribute('target');
-  a.classList.add('opacity-50','pointer-events-none');a.insertAdjacentText('beforeend',' (à venir)');
- });
- fetch(D.cv,{method:'HEAD'}).then(r=>{if(!r.ok)throw 0}).catch(()=>{$('#cvbox').innerHTML='<div class="ph rounded-lg p-10 text-center font-m text-sm text-ink/60">Le CV sera affiché ici dès que <b>documents/CV.pdf</b> sera ajouté.</div>'});
-}
+/* (désactivé à la demande : les liens vers les documents restent toujours actifs ;
+   déposez les PDF dans documents/ avec les noms indiqués en haut du fichier) */
 
-/* Navigation : lien actif au défilement + menu mobile */
+/* Navigation : chaque lien du menu affiche sa rubrique seule + menu mobile */
 const links=[...document.querySelectorAll('#nav a')];
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
-document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+const vues=[...document.querySelectorAll('.view')];
+const go=()=>{
+ const id=decodeURIComponent(location.hash.slice(1))||'accueil';
+ const cible=document.getElementById(id);
+ const vue=(cible&&cible.closest('.view'))||vues[0];
+ vues.forEach(v=>v.hidden=v!==vue);
+ links.forEach(a=>a.classList.toggle('on',a.hash==='#'+vue.dataset.view));
+ if(cible&&id!==vue.dataset.view)cible.scrollIntoView();else scrollTo({top:0,behavior:'instant'});
+};
+addEventListener('hashchange',go);go();
 const nav=$('#nav'),burger=$('#burger');
 const setMenu=o=>{nav.classList.toggle('hidden',!o);nav.classList.toggle('flex',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰'};
 burger.onclick=()=>setMenu(nav.classList.contains('hidden'));

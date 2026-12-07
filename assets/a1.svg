@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" role="img" aria-label="Illustration : arborescence Active Directory">
+  <rect width="800" height="384" fill="#0f1b2d"/>
+  <g stroke="#f6f3ec" stroke-opacity=".08" stroke-width="1">
+    <path d="M0 96H800M0 192H800M0 288H800M160 0V384M320 0V384M480 0V384M640 0V384"/>
+  </g>
+  <g fill="none" stroke="#f6f3ec" stroke-opacity=".55" stroke-width="3">
+    <path d="M400 104V150M180 150H620M180 150V190M400 150V190M620 150V190"/>
+    <path d="M180 246V276M130 276H230M130 276V296M230 276V296"/>
+    <path d="M400 246V276M350 276H450M350 276V296M450 276V296"/>
+    <path d="M620 246V276M570 276H670M570 276V296M670 276V296"/>
+  </g>
+  <rect x="300" y="48" width="200" height="56" rx="12" fill="#e8590c"/>
+  <text x="400" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">Domaine</text>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f1b2d" text-anchor="middle">
+    <rect x="115" y="190" width="130" height="56" rx="10" fill="#f6f3ec"/><text x="180" y="225">OU</text>
+    <rect x="335" y="190" width="130" height="56" rx="10" fill="#f6f3ec"/><text x="400" y="225">OU</text>
+    <rect x="555" y="190" width="130" height="56" rx="10" fill="#f6f3ec"/><text x="620" y="225">OU</text>
+  </g>
+  <g fill="#0b7a75">
+    <g id="u"><circle cx="130" cy="312" r="11"/><path d="M110 344a20 16 0 0 1 40 0z"/></g>
+    <use href="#u" x="100"/><use href="#u" x="220"/><use href="#u" x="320"/><use href="#u" x="440"/><use href="#u" x="540"/>
+  </g>
+</svg>
